@@ -1,0 +1,1488 @@
+[
+  {
+    "video_file": "DLKbQkcPDO8.mp4",
+    "url": "https://www.instagram.com/reels/DLKbQkcPDO8/",
+    "video_id": "DLKbQkcPDO8",
+    "title": "Video by jello_haa",
+    "platform": "instagram",
+    "duration": 8.3,
+    "uploader": "젤로ㅣ여행•숙소•카페•맛집•팝업",
+    "content_type": "여행 브이로그",
+    "content_field": "여행/관광",
+    "summary": "몽골 여행 후 다시 가고 싶은 몽골병 소개",
+    "hook": {
+      "category": "감정 자극 훅",
+      "template": "X 다녀오면 무조건 걸리는 병",
+      "actual_text": "몽골 다녀오면 무조건 걸리는 병"
+    },
+    "development": {
+      "category": "리스트형",
+      "template": "항목 나열 (TOP 5, 3가지 방법 등)",
+      "actual_text": "번호 매겨 몽골 매력 포인트 나열"
+    },
+    "cta": {
+      "category": "공유 유도",
+      "template": "같이 X하자는 감성 유도",
+      "actual_text": "이건 약도 없다는데 같이 걸리자~\\!\\!"
+    },
+    "key_expressions": [
+      {
+        "phrase": "차원이 달라",
+        "count": 6,
+        "context": "초원/별/액티비티/노을/대자연/캠핑 등 장면마다 'N. X 차원이 달라' 형태로 반복되는 리프레인"
+      }
+    ],
+    "analysis_note": "음성 없이 텍스트 오버레이+영상미로 감성 전달. '차원이 달라'가 리프레인으로 6회 반복되며 몽골 매력을 리스트형으로 전달",
+    "analyzed_at": "2026-03-03T07:19:53.728453"
+  },
+  {
+    "video_file": "KdO8YZjE8cw.mp4",
+    "url": "https://www.youtube.com/shorts/KdO8YZjE8cw",
+    "video_id": "KdO8YZjE8cw",
+    "title": "아마 세상에서 제일 귀여운 동그란 초밥",
+    "platform": "youtube",
+    "duration": 33,
+    "uploader": "독고독",
+    "content_type": "먹방/맛집탐방",
+    "content_field": "카페/디저트",
+    "summary": "알록달록 동그란 초밥을 소개하며 먹는 맛집 탐방 숏폼",
+    "hook": {
+      "category": "비주얼 훅 (무자막)",
+      "template": "치즈/크림 늘어나는 극접 클로즈업",
+      "actual_text": "알록달록 동그란 초밥 접시 클로즈업 + '아마 세상에서 가장 귀여운 초밥'"
+    },
+    "development": {
+      "category": "스텝바이스텝",
+      "template": "음식 비주얼 → 시식 리액션 → 정보 공유 (맛집/먹방)",
+      "actual_text": "동그란 초밥 비주얼 → 크리에이터 시식 리액션 → '너무 재밌고' 감상 공유"
+    },
+    "cta": {
+      "category": "암시적 CTA (콘텐츠 자체가 CTA)",
+      "template": "힐링 콘텐츠로 자발적 저장/공유 유도",
+      "actual_text": "귀여운 초밥 비주얼로 자발적 저장 유도"
+    },
+    "analysis_note": "독특한 비주얼(동그란 초밥)이 핵심 훅. 짧은 길이로 음식 비주얼에 집중하는 전형적 맛집 숏폼",
+    "analyzed_at": "2026-03-03T17:41:28.727150"
+  },
+  {
+    "video_file": "cg9gxMbwwW4.mp4",
+    "url": "https://www.youtube.com/shorts/cg9gxMbwwW4",
+    "video_id": "cg9gxMbwwW4",
+    "title": "일본 편의점 디저트 리뷰",
+    "platform": "youtube",
+    "duration": 59,
+    "uploader": "뉴욕세끼 NYeat",
+    "content_type": "리뷰/추천",
+    "content_field": "카페/디저트",
+    "summary": "일본 편의점 디저트를 1,000원대 가격 강조하며 리뷰하는 숏폼",
+    "hook": {
+      "category": "충격/반전 훅",
+      "template": "이게 X만원?! (가격 충격)",
+      "actual_text": "'단돈 1,000원이에요' 크림빵 클로즈업으로 가격 충격 시작"
+    },
+    "development": {
+      "category": "스텝바이스텝",
+      "template": "음식 비주얼 → 시식 리액션 → 정보 공유 (맛집/먹방)",
+      "actual_text": "편의점 디저트 나열 → 하나씩 시식 → '박살이 났어요' 극찬 리액션"
+    },
+    "cta": {
+      "category": "저장 유도",
+      "template": "저장해두고 다음에 X 할 때 참고하세요",
+      "actual_text": "일본 여행 시 편의점 디저트 참고용 저장 유도"
+    },
+    "analysis_note": "가격 충격 훅 + 여행 꿀팁 정보성. 마지막 CCTV 풍 컷으로 유머 포인트 추가",
+    "analyzed_at": "2026-03-03T17:41:28.727150"
+  },
+  {
+    "video_file": "DBicK5JRUZj.mp4",
+    "url": "https://www.instagram.com/reel/DBicK5JRUZj/",
+    "video_id": "DBicK5JRUZj",
+    "title": "데일리 가방/옷 추천템",
+    "platform": "instagram",
+    "duration": 44,
+    "uploader": "유트루",
+    "content_type": "언박싱/하울",
+    "content_field": "패션/코디",
+    "summary": "데일리 가방과 옷 추천 아이템을 하나씩 소개하는 하울 숏폼",
+    "hook": {
+      "category": "감정 자극 훅",
+      "template": "이거 난리 난 신상인데 솔직히 말할게",
+      "actual_text": "'와 대박 성공 여러분 이게' + 가방 언박싱 시작"
+    },
+    "development": {
+      "category": "리스트형",
+      "template": "항목 나열 (TOP 5, 3가지 방법 등)",
+      "actual_text": "가방 소개 → 스트라이프 셔츠(쇼핑몰 사진 비교) → 미니백 소개"
+    },
+    "cta": {
+      "category": "롱폼 유도",
+      "template": "풀리뷰 영상은 프로필 링크에서!",
+      "actual_text": "yoovlog 유튜브 채널 워터마크로 풀영상 유도"
+    },
+    "analysis_note": "제목 고정 '데일리 가방/옷 추천템'으로 시리즈 인지. 실제 착용+쇼핑몰 사진 비교가 신뢰감 형성",
+    "analyzed_at": "2026-03-03T17:41:28.727150"
+  },
+  {
+    "video_file": "w0HUO54SXSg.mp4",
+    "url": "https://www.youtube.com/shorts/w0HUO54SXSg",
+    "video_id": "w0HUO54SXSg",
+    "title": "에어팟4 노캔 성능? 직접 체험시켜드림",
+    "platform": "youtube",
+    "duration": 49,
+    "uploader": "주연 ZUYONI",
+    "content_type": "리뷰/추천",
+    "content_field": "테크/가전",
+    "summary": "에어팟4 노이즈캔슬링 성능을 귀 모형으로 직접 비교 체험시켜주는 테크 리뷰 숏폼",
+    "hook": {
+      "category": "질문/도전 훅",
+      "template": "혹시 X 해보신 적 있으세요?",
+      "actual_text": "'에어팟4 노캔 성능? 직접 체험시켜드림' + '리뷰 요청이 정말 많았던 제품!'"
+    },
+    "development": {
+      "category": "대결/비교",
+      "template": "동일 조건 테스트 → 화면 분할 → 승자 선언",
+      "actual_text": "기내 소음 상황 재현 → 버즈3 ANC OFF vs 에어팟4 귀 모형 비교 테스트"
+    },
+    "cta": {
+      "category": "롱폼 유도",
+      "template": "더 자세한 내용은 풀영상에서 확인하세요",
+      "actual_text": "'자세한 리뷰는 본영상 참고!' + '테크지식!' 엔딩 카드"
+    },
+    "analysis_note": "귀 모형으로 실제 소음 차단 체험을 시켜주는 차별화된 리뷰 방식. 숏폼→롱폼 유도 전략",
+    "analyzed_at": "2026-03-03T17:41:28.727150"
+  },
+  {
+    "video_file": "C6v1vsnPtwp.mp4",
+    "url": "https://www.instagram.com/reel/C6v1vsnPtwp/",
+    "video_id": "C6v1vsnPtwp",
+    "title": "두바이 초콜릿 직접 만들기",
+    "platform": "instagram",
+    "duration": 60,
+    "uploader": "젼언니",
+    "content_type": "튜토리얼/하우투",
+    "content_field": "카페/디저트",
+    "summary": "국제 배송이 안 되는 두바이 초콜릿을 집에서 직접 만드는 레시피 튜토리얼",
+    "hook": {
+      "category": "정보/교육 훅",
+      "template": "X하는 사람 99%가 모르는 Y",
+      "actual_text": "'No international shipping YET ❌' / '국제 배송 안됨' → 그래서 직접 만들어보겠다는 동기 부여"
+    },
+    "development": {
+      "category": "스텝바이스텝",
+      "template": "재료 나열 → 조리 과정 빠른 컷 → 완성 클로즈업",
+      "actual_text": "문제 제시(배송불가) → 재료 준비 → 생크림 넣기 → 초콜릿 완성 '꽤 잘 만들지 않았나요?'"
+    },
+    "cta": {
+      "category": "댓글 유도",
+      "template": "여러분은 어떠세요? 댓글로!",
+      "actual_text": "'꽤 잘 만들지 않았나요?' 질문형 마무리로 댓글 유도"
+    },
+    "analysis_note": "트렌드 아이템(두바이 초콜릿) + 문제-해결 구조. 국제 배송 불가를 훅으로 활용한 DIY 레시피",
+    "analyzed_at": "2026-03-03T17:41:28.727150"
+  },
+  {
+    "video_file": "DEjwrOqSbzA.mp4",
+    "url": "https://www.instagram.com/reel/DEjwrOqSbzA/",
+    "video_id": "DEjwrOqSbzA",
+    "title": "혼자놀기 in 고터",
+    "platform": "instagram",
+    "duration": 48,
+    "uploader": "홀로나나",
+    "content_type": "광고/협찬",
+    "content_field": "자기계발",
+    "summary": "고속터미널 혼자놀기 브이로그 형태로 Speak 영어학습 앱을 자연스럽게 소개하는 광고 숏폼",
+    "hook": {
+      "category": "스토리텔링 훅",
+      "template": "X를 도전했는데 Y 되었습니다",
+      "actual_text": "'혼자놀기 in 고터' + '올해 뉴욕 갑니다' 로 일상+목표 제시"
+    },
+    "development": {
+      "category": "루틴/프로세스",
+      "template": "장소 도착 → 탐색/체험 → 감상 → 마무리",
+      "actual_text": "고터 혼자놀기 시작 → 영어 공부 필요성 → Speak 앱 소개 → '잡뉴요커 간다'"
+    },
+    "cta": {
+      "category": "구매/링크 유도",
+      "template": "프로필 링크에서 확인하세요",
+      "actual_text": "Speak 앱 로고 노출 + 프로필 링크 유도"
+    },
+    "analysis_note": "브이로그 형태의 네이티브 광고. 뉴욕 여행 목표→영어 학습 필요성→Speak 앱 자연스러운 연결",
+    "analyzed_at": "2026-03-03T17:41:28.727150"
+  },
+  {
+    "video_file": "DAYLvSHOJUS.mp4",
+    "url": "https://www.instagram.com/reel/DAYLvSHOJUS/",
+    "video_id": "DAYLvSHOJUS",
+    "title": "연도별 내가 찍었던 feels 챌린지",
+    "platform": "instagram",
+    "duration": 39,
+    "uploader": "핀아",
+    "content_type": "댄스/커버",
+    "content_field": "음악/악기",
+    "summary": "연도별로 찍었던 feels 댄스 챌린지를 모아 성장 과정을 보여주는 댄스 숏폼",
+    "hook": {
+      "category": "비주얼 훅 (무자막)",
+      "template": "음악 비트와 동시에 퍼포먼스 시작",
+      "actual_text": "'연도별 내가 찍었던 feels 챌린지' 자막 + 즉시 댄스 시작"
+    },
+    "development": {
+      "category": "비포-애프터",
+      "template": "체중/외모 변천사 타임라인 구성",
+      "actual_text": "2022년 → 연도별 같은 챌린지 반복으로 댄스 실력 성장 과정 비교"
+    },
+    "cta": {
+      "category": "암시적 CTA (콘텐츠 자체가 CTA)",
+      "template": "영상 루프로 자연 재시청 유도",
+      "actual_text": "연도별 비교 자체가 재시청 유도 + 댄스 퍼포먼스로 저장 유도"
+    },
+    "analysis_note": "같은 챌린지를 연도별로 모아 성장 서사 형성. 비포-애프터 구조로 몰입감 극대화",
+    "analyzed_at": "2026-03-03T17:41:28.727150"
+  },
+  {
+    "video_file": "C7_vBq1SaXI.mp4",
+    "url": "https://www.instagram.com/reel/C7_vBq1SaXI/",
+    "video_id": "C7_vBq1SaXI",
+    "title": "Bubblegum 립싱크 커버",
+    "platform": "instagram",
+    "duration": 24,
+    "uploader": "펀치바니",
+    "content_type": "댄스/커버",
+    "content_field": "음악/악기",
+    "summary": "차 안에서 Bubblegum 노래에 맞춰 립싱크하는 감성 커버 숏폼",
+    "hook": {
+      "category": "비주얼 훅 (무자막)",
+      "template": "음악 비트와 동시에 퍼포먼스 시작",
+      "actual_text": "차 안에서 노래 시작과 동시에 립싱크 퍼포먼스"
+    },
+    "development": {
+      "category": "반전/서프라이즈",
+      "template": "밈 재생 → 갑자기 프로급 재해석",
+      "actual_text": "차 안 캐주얼한 분위기 → 감성적 립싱크 퍼포먼스 → 여유로운 미소 마무리"
+    },
+    "cta": {
+      "category": "암시적 CTA (콘텐츠 자체가 CTA)",
+      "template": "영상 루프로 자연 재시청 유도",
+      "actual_text": "짧은 길이 + 감성적 분위기로 자연 루프 재시청"
+    },
+    "analysis_note": "24초 초단편 립싱크. 차 안 자연광 + 감성 분위기가 핵심. 텍스트 없이 퍼포먼스만으로 구성",
+    "analyzed_at": "2026-03-03T17:41:28.727150"
+  },
+  {
+    "video_file": "JInpeP3R4eM.mp4",
+    "url": "https://www.youtube.com/shorts/JInpeP3R4eM",
+    "video_id": "JInpeP3R4eM",
+    "title": "1분 화장asmr/1분 메이크업/뭐? 3분밖에 안남았어?? 1분안에 화장해줄게!!",
+    "platform": "youtube",
+    "duration": 64,
+    "uploader": "소린asmr ",
+    "content_type": "ASMR",
+    "content_field": "뷰티/메이크업",
+    "summary": "1분 안에 화장을 완성하는 ASMR 메이크업 영상. 브러시/퍼프 소리 중심",
+    "hook": {
+      "category": "비주얼 훅 (무자막)",
+      "template": "맨얼굴 → 메이크업 타임랩스 시작",
+      "actual_text": "맨얼굴에 머리 올리는 장면 + ASMR 소리로 시작"
+    },
+    "development": {
+      "category": "루틴/프로세스",
+      "template": "기상 → 스킨케어 → 메이크업 → 코디 → 외출 (GRWM)",
+      "actual_text": "헤어 정리 → 베이스 → 아이 메이크업 → 립 순서로 ASMR 진행"
+    },
+    "cta": {
+      "category": "암시적 CTA (콘텐츠 자체가 CTA)",
+      "template": "영상 루프로 자연 재시청 유도",
+      "actual_text": "ASMR 루프 포맷으로 반복 시청 유도"
+    },
+    "analysis_note": "속삭임 없는 순수 소리 ASMR. 빠른 템포 1분 완성 컨셉",
+    "analyzed_at": "2026-03-03T19:09:54.068743"
+  },
+  {
+    "video_file": "8_iWeh13OJY.mp4",
+    "url": "https://www.youtube.com/shorts/8_iWeh13OJY",
+    "video_id": "8_iWeh13OJY",
+    "title": "라떼아트 asmr #shorts",
+    "platform": "youtube",
+    "duration": 47,
+    "uploader": "",
+    "content_type": "ASMR",
+    "content_field": "카페/디저트",
+    "summary": "바리스타가 에스프레소 머신으로 라떼아트를 만드는 과정 ASMR",
+    "hook": {
+      "category": "비주얼 훅 (무자막)",
+      "template": "ASMR 조리 소리로 시작하는 무음 레시피",
+      "actual_text": "에스프레소 머신 클로즈업 + 커피 추출 소리로 시작"
+    },
+    "development": {
+      "category": "스텝바이스텝",
+      "template": "재료 나열 → 조리 과정 빠른 컷 → 완성 클로즈업",
+      "actual_text": "에스프레소 추출 → 우유 스팀 → 라떼아트 완성 클로즈업"
+    },
+    "cta": {
+      "category": "암시적 CTA (콘텐츠 자체가 CTA)",
+      "template": "힐링 콘텐츠로 자발적 저장/공유 유도",
+      "actual_text": "라떼아트 완성 비주얼로 자연스러운 저장/공유 유도"
+    },
+    "analysis_note": "나레이션 없는 순수 카페 ASMR. 에스프레소 머신 소리 + 라떼아트 비주얼",
+    "analyzed_at": "2026-03-03T19:09:54.068743"
+  },
+  {
+    "video_file": "ZKRflueedn0.mp4",
+    "url": "https://www.youtube.com/shorts/ZKRflueedn0",
+    "video_id": "ZKRflueedn0",
+    "title": "요리 ASMR",
+    "platform": "youtube",
+    "duration": 26,
+    "uploader": "",
+    "content_type": "ASMR",
+    "content_field": "요리/레시피",
+    "summary": "요리 과정의 소리에 집중한 ASMR 쿡방",
+    "hook": {
+      "category": "비주얼 훅 (무자막)",
+      "template": "ASMR 조리 소리로 시작하는 무음 레시피",
+      "actual_text": "재료 손질 소리 클로즈업으로 시작"
+    },
+    "development": {
+      "category": "스텝바이스텝",
+      "template": "재료 나열 → 조리 과정 빠른 컷 → 완성 클로즈업",
+      "actual_text": "재료 준비 소리 → 조리 과정 ASMR → 완성 플레이팅"
+    },
+    "cta": {
+      "category": "암시적 CTA (콘텐츠 자체가 CTA)",
+      "template": "힐링 콘텐츠로 자발적 저장/공유 유도",
+      "actual_text": "요리 소리 힐링 포맷으로 자연 재시청"
+    },
+    "analysis_note": "짧은 요리 ASMR. 칼질/볶음 소리 중심 무나레이션",
+    "analyzed_at": "2026-03-03T19:09:54.068743"
+  },
+  {
+    "video_file": "SnXUTTw-jyo.mp4",
+    "url": "https://www.youtube.com/shorts/SnXUTTw-jyo",
+    "video_id": "SnXUTTw-jyo",
+    "title": "[IVE/원영] Get ready with 원영",
+    "platform": "youtube",
+    "duration": 69,
+    "uploader": "지안",
+    "content_type": "GRWM/루틴",
+    "content_field": "뷰티/메이크업",
+    "summary": "아이브 원영의 겟레디위드미 메이크업 루틴. 화면 분할 구성",
+    "hook": {
+      "category": "비주얼 훅 (무자막)",
+      "template": "맨얼굴 → 메이크업 타임랩스 시작",
+      "actual_text": "원영 클로즈업 + 'WOONYOUNG's Get Ready With Me' 타이틀"
+    },
+    "development": {
+      "category": "루틴/프로세스",
+      "template": "기상 → 스킨케어 → 메이크업 → 코디 → 외출 (GRWM)",
+      "actual_text": "스킨케어 → 베이스 → 아이 메이크업 → 립 → 완성 룩 공개"
+    },
+    "cta": {
+      "category": "팔로우/구독 유도",
+      "template": "구독하면 매주 X 올려드려요",
+      "actual_text": "아이브 채널 구독으로 더 많은 GRWM 시청 유도"
+    },
+    "analysis_note": "아이돌 GRWM 포맷. 화면 분할로 과정+결과 동시 노출. 팬덤 소구",
+    "analyzed_at": "2026-03-03T19:09:54.068743"
+  },
+  {
+    "video_file": "w05icQue61o.mp4",
+    "url": "https://www.youtube.com/shorts/w05icQue61o",
+    "video_id": "w05icQue61o",
+    "title": "깔끔하게 출근룩 코디 추천  2025 패션트렌드 한눈에  #shorts",
+    "platform": "youtube",
+    "duration": 19,
+    "uploader": "모다카사",
+    "content_type": "GRWM/루틴",
+    "content_field": "패션/코디",
+    "summary": "2025 출근룩 코디 추천. 명품 가방 비주얼로 시작하는 코디 루틴",
+    "hook": {
+      "category": "비주얼 훅 (무자막)",
+      "template": "택배 박스 더미 비주얼로 호기심 유발",
+      "actual_text": "루이비통 가방 클로즈업 비주얼로 시선 사로잡기"
+    },
+    "development": {
+      "category": "루틴/프로세스",
+      "template": "기상 → 스킨케어 → 메이크업 → 코디 → 외출 (GRWM)",
+      "actual_text": "가방 → 옷 매칭 → 액세서리 → 출근룩 완성"
+    },
+    "cta": {
+      "category": "저장 유도",
+      "template": "저장해두고 다음에 X 할 때 참고하세요",
+      "actual_text": "출근룩 참고용 저장 유도"
+    },
+    "analysis_note": "19초 초단편. 제품 비주얼 중심 빠른 코디 루틴",
+    "analyzed_at": "2026-03-03T19:09:54.068743"
+  },
+  {
+    "video_file": "srZpHucUJuY.mp4",
+    "url": "https://www.youtube.com/shorts/srZpHucUJuY",
+    "video_id": "srZpHucUJuY",
+    "title": "[BE-OBJECT] SHORTS l 시세이도 글로우 쿠션",
+    "platform": "youtube",
+    "duration": 16.0,
+    "uploader": "BE-OBJECT l 비오브젝트",
+    "content_type": "광고/협찬",
+    "content_field": "뷰티/메이크업",
+    "summary": "시세이도 글로우 쿠션 광고. 제품 비주얼 클로즈업 중심",
+    "hook": {
+      "category": "비주얼 훅 (무자막)",
+      "template": "완성품 스포일러 → 과정 되감기",
+      "actual_text": "어두운 배경에 쿠션 제품 등장 시네마틱 비주얼"
+    },
+    "development": {
+      "category": "문제-해결",
+      "template": "문제 제시 → 원인 설명 → 해결법 시연 → 비포애프터",
+      "actual_text": "제품 비주얼 → 사용 시연 → 글로우 피부 결과"
+    },
+    "cta": {
+      "category": "구매/링크 유도",
+      "template": "프로필 링크에서 확인하세요",
+      "actual_text": "시세이도 제품 구매 링크 유도"
+    },
+    "analysis_note": "17초 브랜드 광고. 시네마틱 제품 샷 + 짧은 사용 시연",
+    "analyzed_at": "2026-03-03T19:09:54.068743"
+  },
+  {
+    "video_file": "VMeVHyUBlMg.mp4",
+    "url": "https://www.youtube.com/shorts/VMeVHyUBlMg",
+    "video_id": "VMeVHyUBlMg",
+    "title": "[스마트싱스 일상도감] No.07 스마트 메탈 싱스 | 삼성전자",
+    "platform": "youtube",
+    "duration": 46.0,
+    "uploader": "삼성전자 Samsung Electronics",
+    "content_type": "광고/협찬",
+    "content_field": "테크/가전",
+    "summary": "삼성 스마트싱스 IoT 가전 광고. 일러스트 애니메이션 스타일",
+    "hook": {
+      "category": "스토리텔링 훅",
+      "template": "이건 꼭 말씀드려야 할 것 같아서",
+      "actual_text": "'스마트싱스 일상도감' 타이틀 + 샤워하며 노래하는 일러스트 캐릭터"
+    },
+    "development": {
+      "category": "문제-해결",
+      "template": "문제 제시 → 원인 설명 → 해결법 시연 → 비포애프터",
+      "actual_text": "일상 불편 상황 → 스마트싱스로 기기 연동 → 편리한 생활"
+    },
+    "cta": {
+      "category": "구매/링크 유도",
+      "template": "프로필 링크에서 확인하세요",
+      "actual_text": "삼성 스마트싱스 앱 다운로드 유도"
+    },
+    "analysis_note": "일러스트 애니메이션 브랜드 광고. 유머러스한 일상 상황 연출",
+    "analyzed_at": "2026-03-03T19:09:54.068743"
+  },
+  {
+    "video_file": "98ib6qYxHvk.mp4",
+    "url": "https://www.youtube.com/shorts/98ib6qYxHvk",
+    "video_id": "98ib6qYxHvk",
+    "title": "FatFace: Time for New - new men's shorts collection.",
+    "platform": "youtube",
+    "duration": 18,
+    "uploader": "FatFace",
+    "content_type": "광고/협찬",
+    "content_field": "패션/코디",
+    "summary": "FatFace 남성 반바지 신상 컬렉션 광고. 활동적 라이프스타일 연출",
+    "hook": {
+      "category": "비주얼 훅 (무자막)",
+      "template": "풍경/분위기 와이드샷 → 피사체 등장",
+      "actual_text": "달리는 남성 다이나믹 샷 + 타이머 오버레이"
+    },
+    "development": {
+      "category": "리스트형",
+      "template": "항목 나열 (TOP 5, 3가지 방법 등)",
+      "actual_text": "다양한 컬러/스타일 반바지 순차 착용 시연"
+    },
+    "cta": {
+      "category": "구매/링크 유도",
+      "template": "프로필 링크에서 확인하세요",
+      "actual_text": "FatFace 컬렉션 구매 유도"
+    },
+    "analysis_note": "18초 해외 브랜드 광고. 라이프스타일 무드보드 스타일 편집",
+    "analyzed_at": "2026-03-03T19:09:54.068743"
+  },
+  {
+    "video_file": "5Ddr8N8f5zg.mp4",
+    "url": "https://www.youtube.com/shorts/5Ddr8N8f5zg",
+    "video_id": "5Ddr8N8f5zg",
+    "title": "(광고❌)뷰티전문가가 뽑은 인기 선크림 1위 제품은? #shorts",
+    "platform": "youtube",
+    "duration": 60,
+    "uploader": "컨슈머 리포트",
+    "content_type": "랭킹/비교",
+    "content_field": "뷰티/메이크업",
+    "summary": "뷰티 전문가가 선정한 인기 선크림 랭킹. Consumer Report 스타일",
+    "hook": {
+      "category": "질문/도전 훅",
+      "template": "X만원대 중 1등은?",
+      "actual_text": "뷰티전문가가 뽑은 인기 선크림 1위 제품은?"
+    },
+    "development": {
+      "category": "카운트다운/랭킹",
+      "template": "가격대별 제품 비교 후 최종 순위 선언",
+      "actual_text": "5개 선크림 나열 → 각 장단점 비교 → 1위 공개"
+    },
+    "cta": {
+      "category": "저장 유도",
+      "template": "저장해두고 다음에 X 할 때 참고하세요",
+      "actual_text": "선크림 구매 시 참고할 수 있게 저장 유도"
+    },
+    "analysis_note": "광고 아님 명시. Consumer Report 그래픽 스타일. 신뢰도 강조",
+    "analyzed_at": "2026-03-03T19:09:54.068743"
+  },
+  {
+    "video_file": "T4PxZVQdLEM.mp4",
+    "url": "https://www.youtube.com/shorts/T4PxZVQdLEM",
+    "video_id": "T4PxZVQdLEM",
+    "title": "내가 좋아하는 디저트 순위🍨",
+    "platform": "youtube",
+    "duration": 28.0,
+    "uploader": "솔방울",
+    "content_type": "랭킹/비교",
+    "content_field": "카페/디저트",
+    "summary": "개인 취향 기반 디저트 순위 공개. 카메라 REC 오버레이 스타일",
+    "hook": {
+      "category": "비주얼 훅 (무자막)",
+      "template": "치즈/크림 늘어나는 극접 클로즈업",
+      "actual_text": "와플+솜사탕 비주얼 클로즈업 + 카메라 REC 오버레이"
+    },
+    "development": {
+      "category": "카운트다운/랭킹",
+      "template": "3위 → 2위 → 1위 순차 공개 (랭크 카드 그래픽)",
+      "actual_text": "좋아하는 디저트 순서대로 비주얼 공개"
+    },
+    "cta": {
+      "category": "투표/선택 유도",
+      "template": "A vs B 여러분 선택은?",
+      "actual_text": "여러분 최애 디저트는? 댓글로 투표"
+    },
+    "analysis_note": "카메라 REC UI 오버레이로 차별화. 디저트 비주얼 소구",
+    "analyzed_at": "2026-03-03T19:09:54.068743"
+  },
+  {
+    "video_file": "HdlSF6ydFyQ.mp4",
+    "url": "https://www.youtube.com/shorts/HdlSF6ydFyQ",
+    "video_id": "HdlSF6ydFyQ",
+    "title": "가전제품 추천 판매순위 Top10 || 가격 평점 후기 비교",
+    "platform": "youtube",
+    "duration": 57.0,
+    "uploader": "코코티비",
+    "content_type": "랭킹/비교",
+    "content_field": "테크/가전",
+    "summary": "가전제품 판매 순위 Top10. 가격/평점/후기 데이터 기반 비교",
+    "hook": {
+      "category": "정보/교육 훅",
+      "template": "X만원대 중 1등은?",
+      "actual_text": "가전제품 추천 판매순위 Top10 타이틀"
+    },
+    "development": {
+      "category": "카운트다운/랭킹",
+      "template": "가격대별 제품 비교 후 최종 순위 선언",
+      "actual_text": "10위→1위 순차 공개 + 가격/평점 데이터 비교"
+    },
+    "cta": {
+      "category": "저장 유도",
+      "template": "저장해두고 다음에 X 할 때 참고하세요",
+      "actual_text": "가전 구매 시 참고 저장 유도"
+    },
+    "analysis_note": "데이터 기반 랭킹 영상. 그래픽 카드 중심 편집. 정보 밀도 높음",
+    "analyzed_at": "2026-03-03T19:09:54.068743"
+  },
+  {
+    "video_file": "APveIGDYO8E.mp4",
+    "url": "https://www.youtube.com/shorts/APveIGDYO8E",
+    "video_id": "APveIGDYO8E",
+    "title": "#shorts 모바일 게임 추천",
+    "platform": "youtube",
+    "duration": 64,
+    "uploader": "플레이오 Playio",
+    "content_type": "리뷰/추천",
+    "content_field": "게임",
+    "summary": "모바일 게임 '마스터 오브 나이츠' 소개 리뷰. 여성 프레젠터",
+    "hook": {
+      "category": "스토리텔링 훅",
+      "template": "X를 도전했는데 Y 되었습니다",
+      "actual_text": "'신이 된 플레이어가' — 게임 세계관 소개로 시작"
+    },
+    "development": {
+      "category": "리스트형",
+      "template": "항목 나열 (TOP 5, 3가지 방법 등)",
+      "actual_text": "게임 특징 → 플레이 화면 → 장점 나열"
+    },
+    "cta": {
+      "category": "구매/링크 유도",
+      "template": "프로필 링크에서 확인하세요",
+      "actual_text": "게임 다운로드 링크 유도"
+    },
+    "analysis_note": "게임 광고형 리뷰. GAME 로고 상단 노출. 프레젠터 + 게임 화면 교차",
+    "analyzed_at": "2026-03-03T19:09:54.068743"
+  },
+  {
+    "video_file": "0sjrRDqHrNo.mp4",
+    "url": "https://www.youtube.com/shorts/0sjrRDqHrNo",
+    "video_id": "0sjrRDqHrNo",
+    "title": "뷰티학과도 급할 때 쿠팡씀. 브러쉬 추천🙌🏻  #shorts",
+    "platform": "youtube",
+    "duration": 61.0,
+    "uploader": "컨슈머 리포트",
+    "content_type": "리뷰/추천",
+    "content_field": "뷰티/메이크업",
+    "summary": "뷰티학과 학생이 추천하는 쿠팡 가성비 브러쉬 리뷰",
+    "hook": {
+      "category": "정보/교육 훅",
+      "template": "X하는 사람 99%가 모르는 Y",
+      "actual_text": "뷰티학과 Pick! 쿠팡 브러쉬로 숏톤 블러 잘하는 법"
+    },
+    "development": {
+      "category": "스텝바이스텝",
+      "template": "1단계 → 2단계 → 3단계 순차 설명 (타이머 표시)",
+      "actual_text": "브러쉬 소개 → 테크닉 시연 → 결과 비교"
+    },
+    "cta": {
+      "category": "저장 유도",
+      "template": "저장해두고 다음에 X 할 때 참고하세요",
+      "actual_text": "뷰티 팁 저장 유도"
+    },
+    "analysis_note": "전문성(뷰티학과) 활용 신뢰도 확보. 가성비 소구. 유행 포인트 메이크업 팁 결합",
+    "analyzed_at": "2026-03-03T19:09:54.068743"
+  },
+  {
+    "video_file": "3frkEDAb-G0.mp4",
+    "url": "https://www.youtube.com/shorts/3frkEDAb-G0",
+    "video_id": "3frkEDAb-G0",
+    "title": "에프터신청 100%!! 옷 컬러 스타일링 코디 참고! #shorts",
+    "platform": "youtube",
+    "duration": 61,
+    "uploader": "어린이날이브의 디자인이야기",
+    "content_type": "리뷰/추천",
+    "content_field": "패션/코디",
+    "summary": "에프터 신청률 100% 달성 코디 비법. 컬러 스타일링 중심",
+    "hook": {
+      "category": "충격/반전 훅",
+      "template": "이게 X만원?! (가격 충격)",
+      "actual_text": "에프터신청 100%!! 강렬한 숫자 훅"
+    },
+    "development": {
+      "category": "리스트형",
+      "template": "항목 나열 (TOP 5, 3가지 방법 등)",
+      "actual_text": "컬러별 코디 조합 순차 소개"
+    },
+    "cta": {
+      "category": "저장 유도",
+      "template": "저장해두고 다음에 X 할 때 참고하세요",
+      "actual_text": "코디 참고용 저장 유도"
+    },
+    "analysis_note": "데이팅 맥락 코디 추천. 연애/자신감 소구. 커플 비주얼",
+    "analyzed_at": "2026-03-03T19:09:54.068743"
+  },
+  {
+    "video_file": "GEe365eBQb4.mp4",
+    "url": "https://www.youtube.com/shorts/GEe365eBQb4",
+    "video_id": "GEe365eBQb4",
+    "title": "바지락 칼국수 이렇게 만듭니다",
+    "platform": "youtube",
+    "duration": 60,
+    "uploader": "",
+    "content_type": "먹방/맛집탐방",
+    "content_field": "요리/레시피",
+    "summary": "바지락 칼국수 조리 과정을 보여주는 먹방 겸 레시피 영상",
+    "hook": {
+      "category": "비주얼 훅 (무자막)",
+      "template": "ASMR 조리 소리로 시작하는 무음 레시피",
+      "actual_text": "바지락 넣는 조리 장면 + '바지락 한 바가지를 넣어도' 자막"
+    },
+    "development": {
+      "category": "스텝바이스텝",
+      "template": "재료 나열 → 조리 과정 빠른 컷 → 완성 클로즈업",
+      "actual_text": "바지락 손질 → 육수 끓이기 → 면 넣기 → 완성 + 시식"
+    },
+    "cta": {
+      "category": "저장 유도",
+      "template": "저장해두고 다음에 X 할 때 참고하세요",
+      "actual_text": "레시피 저장 유도"
+    },
+    "analysis_note": "조리 과정 중심 먹방. 자막 오버레이로 레시피 정보 제공",
+    "analyzed_at": "2026-03-03T19:09:54.068743"
+  },
+  {
+    "video_file": "8Hj4z6vKbNU.mp4",
+    "url": "https://www.youtube.com/shorts/8Hj4z6vKbNU",
+    "video_id": "8Hj4z6vKbNU",
+    "title": "팀 차이",
+    "platform": "youtube",
+    "duration": 49,
+    "uploader": "영법사",
+    "content_type": "밈/유머/스킷",
+    "content_field": "게임",
+    "summary": "스폰지밥 밈으로 게임 내 우리팀 vs 상대팀 비교 유머",
+    "hook": {
+      "category": "비주얼 훅 (무자막)",
+      "template": "밈 재생 → 갑자기 프로급 재해석",
+      "actual_text": "스폰지밥+뚱이 밈 + '우리 원딜, 서폿' 자막"
+    },
+    "development": {
+      "category": "대결/비교",
+      "template": "동일 조건 테스트 → 화면 분할 → 승자 선언",
+      "actual_text": "우리팀 서폿 밈 → 상대팀 서폿 밈 비교 반복"
+    },
+    "cta": {
+      "category": "댓글 유도",
+      "template": "여러분은 어떠세요? 댓글로!",
+      "actual_text": "게이머 공감 댓글 유도"
+    },
+    "analysis_note": "애니메이션 밈 편집. 게이머 공감 유머. 짧은 반복 구조",
+    "analyzed_at": "2026-03-03T19:09:54.068743"
+  },
+  {
+    "video_file": "gcPv1mRFYqA.mp4",
+    "url": "https://www.youtube.com/shorts/gcPv1mRFYqA",
+    "video_id": "gcPv1mRFYqA",
+    "title": "얘 뭐가 없어졌는데..? #고양이 #앵무새 #반려동물",
+    "platform": "youtube",
+    "duration": 7.0,
+    "uploader": "인생과행복스토리",
+    "content_type": "밈/유머/스킷",
+    "content_field": "반려동물",
+    "summary": "중성화한 고양이에게 앵무새가 도발하는 웃긴 반려동물 영상",
+    "hook": {
+      "category": "스토리텔링 훅",
+      "template": "X를 도전했는데 Y 되었습니다",
+      "actual_text": "'중성화한 고양이한테 앵무새가 도발을..' 자막 훅"
+    },
+    "development": {
+      "category": "반전/서프라이즈",
+      "template": "평범한 시작 → 점점 에스컬레이션 → 예상치 못한 결말",
+      "actual_text": "고양이+앵무새 동거 → 앵무새 도발 → 고양이 무반응 반전"
+    },
+    "cta": {
+      "category": "댓글 유도",
+      "template": "여러분은 어떠세요? 댓글로!",
+      "actual_text": "반려동물 공감 댓글 유도"
+    },
+    "analysis_note": "7초 초단편. 자막 훅 + 동물 리액션. 바이럴 포맷",
+    "analyzed_at": "2026-03-03T19:09:54.068743"
+  },
+  {
+    "video_file": "3Aa4N9wOweM.mp4",
+    "url": "https://www.youtube.com/shorts/3Aa4N9wOweM",
+    "video_id": "3Aa4N9wOweM",
+    "title": "들어봤지...식후경~~",
+    "platform": "youtube",
+    "duration": 11.0,
+    "uploader": "딥커플",
+    "content_type": "밈/유머/스킷",
+    "content_field": "연애/관계",
+    "summary": "커플 차 안에서 '배가 고파' → 식후경 반전 유머 스킷",
+    "hook": {
+      "category": "스토리텔링 훅",
+      "template": "이건 꼭 말씀드려야 할 것 같아서",
+      "actual_text": "'배가 고파' 자막 + 커플 차 안 일상"
+    },
+    "development": {
+      "category": "반전/서프라이즈",
+      "template": "평범한 시작 → 점점 에스컬레이션 → 예상치 못한 결말",
+      "actual_text": "배고프다 → 식사 → '식후경' 반전 엔딩"
+    },
+    "cta": {
+      "category": "댓글 유도",
+      "template": "여러분은 어떠세요? 댓글로!",
+      "actual_text": "커플 공감 댓글 유도"
+    },
+    "analysis_note": "11초 커플 스킷. 한 줄 반전 유머. 공감형 숏폼",
+    "analyzed_at": "2026-03-03T19:09:54.068743"
+  },
+  {
+    "video_file": "anPFft7zOGM.mp4",
+    "url": "https://www.youtube.com/shorts/anPFft7zOGM",
+    "video_id": "anPFft7zOGM",
+    "title": "이렇게 변신이 된다고? 친구아님? 화장전후,메이크업,무쌍메이크업,쿨톤메이크업,Professional make up artist,#shorts",
+    "platform": "youtube",
+    "duration": 107,
+    "uploader": "makeup-art",
+    "content_type": "비포애프터/변신",
+    "content_field": "뷰티/메이크업",
+    "summary": "맨얼굴에서 풀메이크업까지 극적 변신 과정. 무쌍/쿨톤 메이크업",
+    "hook": {
+      "category": "비주얼 훅 (무자막)",
+      "template": "맨얼굴 → 메이크업 타임랩스 시작",
+      "actual_text": "헤어롤러 꽂은 맨얼굴 클로즈업으로 시작"
+    },
+    "development": {
+      "category": "비포-애프터",
+      "template": "변화 전 충격적 상태 → 과정 타임랩스 → 변화 후 공개 + 감동 리액션",
+      "actual_text": "맨얼굴 → 베이스/아이/립 순차 → 완성 룩 반전 공개"
+    },
+    "cta": {
+      "category": "팔로우/구독 유도",
+      "template": "구독하면 매주 X 올려드려요",
+      "actual_text": "더 많은 변신 메이크업 구독 유도"
+    },
+    "analysis_note": "107초 긴 편. 극적 비포애프터 갭 극대화. 무쌍→쌍꺼풀 효과",
+    "analyzed_at": "2026-03-03T19:09:54.068743"
+  },
+  {
+    "video_file": "S1oB6u7WRJ4.mp4",
+    "url": "https://www.youtube.com/shorts/S1oB6u7WRJ4",
+    "video_id": "S1oB6u7WRJ4",
+    "title": "침실에서 거실로 10초만에 변신🛌 (Feat.원룸의 공간활용) #shorts",
+    "platform": "youtube",
+    "duration": 14.0,
+    "uploader": "맨지노선-남자들의 마지노선",
+    "content_type": "비포애프터/변신",
+    "content_field": "인테리어/라이프스타일",
+    "summary": "원룸 공간활용 가구 변신. 침실→거실 10초 전환 시스템",
+    "hook": {
+      "category": "충격/반전 훅",
+      "template": "이 방이 진짜 이렇게 바뀝니다",
+      "actual_text": "미니멀 원룸 전경 → '10초만에 변신' 서프라이즈"
+    },
+    "development": {
+      "category": "비포-애프터",
+      "template": "변화 전 충격적 상태 → 과정 타임랩스 → 변화 후 공개 + 감동 리액션",
+      "actual_text": "침실 모드 → 가구 접기/변형 → 거실 모드 완성"
+    },
+    "cta": {
+      "category": "저장 유도",
+      "template": "자취생/X족 필수 저장!",
+      "actual_text": "원룸 공간활용 아이디어 저장 유도"
+    },
+    "analysis_note": "15초 초단편. 변형 가구 비주얼 임팩트. 자취생 타겟",
+    "analyzed_at": "2026-03-03T19:09:54.068743"
+  },
+  {
+    "video_file": "6xF1c9gJevI.mp4",
+    "url": "https://www.youtube.com/shorts/6xF1c9gJevI",
+    "video_id": "6xF1c9gJevI",
+    "title": "허리 29로 변신한 다이어트 성공기",
+    "platform": "youtube",
+    "duration": 96,
+    "uploader": "건강의 마법사[health]",
+    "content_type": "비포애프터/변신",
+    "content_field": "헬스/운동",
+    "summary": "66년생 다이어트 성공기. 허리 29인치 달성 비포애프터",
+    "hook": {
+      "category": "충격/반전 훅",
+      "template": "이 방이 진짜 이렇게 바뀝니다",
+      "actual_text": "'66년생 다이어트 성공기' + 줄자 허리 측정 비주얼"
+    },
+    "development": {
+      "category": "비포-애프터",
+      "template": "체중/외모 변천사 타임라인 구성",
+      "actual_text": "다이어트 전 사진 → 운동/식단 과정 → 허리 29 결과"
+    },
+    "cta": {
+      "category": "댓글 유도",
+      "template": "여러분은 어떠세요? 댓글로!",
+      "actual_text": "다이어트 경험 공유 댓글 유도"
+    },
+    "analysis_note": "연령대 명시(66년생)로 타겟 확장. 건강천국 로고. 수치 기반 성공 증거",
+    "analyzed_at": "2026-03-03T19:09:54.068743"
+  },
+  {
+    "video_file": "1zBGHBxcVTE.mp4",
+    "url": "https://www.youtube.com/shorts/1zBGHBxcVTE",
+    "video_id": "1zBGHBxcVTE",
+    "title": "가끔씩 툭하고 가버리는 옆자리의 아랴 양",
+    "platform": "youtube",
+    "duration": 31.0,
+    "uploader": "편집러Wlsno",
+    "content_type": "스토리타임",
+    "content_field": "연애/관계",
+    "summary": "애니메이션 캐릭터 활용 연애 감성 스토리타임. 밈 + 실사 편집",
+    "hook": {
+      "category": "감정 자극 훅",
+      "template": "혼자서 이런 데 가봤어?",
+      "actual_text": "네즈코(귀멸의 칼날) 밈 + 공사현장 실사 합성으로 시선 사로잡기"
+    },
+    "development": {
+      "category": "스토리아크",
+      "template": "도입(기대) → 갈등/위기(반전) → 해결/교훈",
+      "actual_text": "옆자리 관심 → 툭 가버리는 반복 → 감성 엔딩"
+    },
+    "cta": {
+      "category": "댓글 유도",
+      "template": "여러분은 어떠세요? 댓글로!",
+      "actual_text": "짝사랑 경험 공감 댓글 유도"
+    },
+    "analysis_note": "애니메이션 밈 + 실사 합성 편집. Z세대 감성 연애 콘텐츠",
+    "analyzed_at": "2026-03-03T19:09:54.068743"
+  },
+  {
+    "video_file": "nSu238x30wQ.mp4",
+    "url": "https://www.youtube.com/shorts/nSu238x30wQ",
+    "video_id": "nSu238x30wQ",
+    "title": "#넷플릭스 #shorts",
+    "platform": "youtube",
+    "duration": 55,
+    "uploader": "Overseas travel after leaving a large company",
+    "content_type": "스토리타임",
+    "content_field": "자기계발",
+    "summary": "넷플릭스 성공 스토리를 통한 자기계발 동기부여 콘텐츠",
+    "hook": {
+      "category": "감정 자극 훅",
+      "template": "전 원래 포기하려 했어요",
+      "actual_text": "Netflix 로고 풀샷으로 시작 → 성공 스토리 티저"
+    },
+    "development": {
+      "category": "스토리아크",
+      "template": "도입(기대) → 갈등/위기(반전) → 해결/교훈",
+      "actual_text": "넷플릭스 초기 위기 → 역경 극복 → 성공 교훈"
+    },
+    "cta": {
+      "category": "팔로우/구독 유도",
+      "template": "구독하면 매주 X 올려드려요",
+      "actual_text": "더 많은 성공 스토리 구독 유도"
+    },
+    "analysis_note": "VREW 편집. 유명 기업 성공 스토리 활용 동기부여 콘텐츠",
+    "analyzed_at": "2026-03-03T19:09:54.068743"
+  },
+  {
+    "video_file": "wsgssgXWFqA.mp4",
+    "url": "https://www.youtube.com/shorts/wsgssgXWFqA",
+    "video_id": "wsgssgXWFqA",
+    "title": "포장맛집 #디올뷰티 언박싱 함께해요💗 #diorbeauty#shorts#unboxing#디올화장품",
+    "platform": "youtube",
+    "duration": 61,
+    "uploader": "술주부전",
+    "content_type": "언박싱/하울",
+    "content_field": "뷰티/메이크업",
+    "summary": "디올 뷰티 제품 언박싱. 포장 디테일부터 제품 개봉까지",
+    "hook": {
+      "category": "비주얼 훅 (무자막)",
+      "template": "택배 박스 더미 비주얼로 호기심 유발",
+      "actual_text": "DIOR 쇼핑백 클로즈업 + 'Dior beauty Unboxing' 타이틀"
+    },
+    "development": {
+      "category": "스텝바이스텝",
+      "template": "1단계 → 2단계 → 3단계 순차 설명 (타이머 표시)",
+      "actual_text": "패키지 개봉 → 포장 디테일 감상 → 제품 하나씩 소개"
+    },
+    "cta": {
+      "category": "구매/링크 유도",
+      "template": "프로필 링크에서 확인하세요",
+      "actual_text": "디올 뷰티 제품 구매 유도"
+    },
+    "analysis_note": "포장맛집 컨셉. 언박싱 ASMR 요소. 럭셔리 브랜드 소구",
+    "analyzed_at": "2026-03-03T19:09:54.068743"
+  },
+  {
+    "video_file": "vQVbiHPTVzc.mp4",
+    "url": "https://www.youtube.com/shorts/vQVbiHPTVzc",
+    "video_id": "vQVbiHPTVzc",
+    "title": "2021년 민음북클럽 언박싱 1분 후기 #shorts",
+    "platform": "youtube",
+    "duration": 57,
+    "uploader": "하루의 책상 haaru's desk",
+    "content_type": "언박싱/하울",
+    "content_field": "테크/가전",
+    "summary": "민음북클럽 구독 박스 언박싱 1분 후기. 포장 개봉 과정",
+    "hook": {
+      "category": "비주얼 훅 (무자막)",
+      "template": "택배 박스 더미 비주얼로 호기심 유발",
+      "actual_text": "테이프 붙은 택배 박스 클로즈업으로 시작"
+    },
+    "development": {
+      "category": "스텝바이스텝",
+      "template": "1단계 → 2단계 → 3단계 순차 설명 (타이머 표시)",
+      "actual_text": "박스 개봉 → 내용물 하나씩 꺼내기 → 간단 후기"
+    },
+    "cta": {
+      "category": "저장 유도",
+      "template": "저장해두고 다음에 X 할 때 참고하세요",
+      "actual_text": "북클럽 가입 참고 저장 유도"
+    },
+    "analysis_note": "1분 후기 컨셉. 구독 서비스 언박싱. 컴팩트한 구성",
+    "analyzed_at": "2026-03-03T19:09:54.068743"
+  },
+  {
+    "video_file": "Z_GhZAYlgpE.mp4",
+    "url": "https://www.youtube.com/shorts/Z_GhZAYlgpE",
+    "video_id": "Z_GhZAYlgpE",
+    "title": "제주 카페투어 | 안덕면 카페 위이(wiee)",
+    "platform": "youtube",
+    "duration": 46,
+    "uploader": "짱짱아",
+    "content_type": "여행 브이로그",
+    "content_field": "카페/디저트",
+    "summary": "제주 안덕면 카페 위이(wiee) 투어. 오션뷰 카페 소개",
+    "hook": {
+      "category": "비주얼 훅 (무자막)",
+      "template": "풍경/분위기 와이드샷 → 피사체 등장",
+      "actual_text": "카페 외관 + 산방산 오션뷰 와이드샷 + 'wiee' 간판"
+    },
+    "development": {
+      "category": "루틴/프로세스",
+      "template": "장소 도착 → 탐색/체험 → 감상 → 마무리",
+      "actual_text": "카페 외관 → 내부 인테리어 → 메뉴 주문 → 뷰 감상"
+    },
+    "cta": {
+      "category": "저장 유도",
+      "template": "저장해두고 다음에 X 할 때 참고하세요",
+      "actual_text": "제주 카페 리스트 저장 유도"
+    },
+    "analysis_note": "오션뷰 비주얼 소구. 위치 정보(안덕면) 명시. 힐링 무드",
+    "analyzed_at": "2026-03-03T19:09:54.068743"
+  },
+  {
+    "video_file": "XB9Bm54xwEE.mp4",
+    "url": "https://www.youtube.com/shorts/XB9Bm54xwEE",
+    "video_id": "XB9Bm54xwEE",
+    "title": "A Day in the Life of a Working Dog | How to Make the Most of Your Time After Work #shorts",
+    "platform": "youtube",
+    "duration": 34.0,
+    "uploader": "꼼아",
+    "content_type": "일상 브이로그",
+    "content_field": "반려동물",
+    "summary": "직장인과 반려견의 하루. 퇴근 후 강아지와 보내는 일상",
+    "hook": {
+      "category": "비주얼 훅 (무자막)",
+      "template": "풍경/분위기 와이드샷 → 피사체 등장",
+      "actual_text": "안아주는 하얀 강아지 클로즈업으로 시작"
+    },
+    "development": {
+      "category": "루틴/프로세스",
+      "template": "아침 시작 → 주요 활동 → 저녁 마무리 하루 일과",
+      "actual_text": "출근 전 강아지 → 퇴근 후 산책 → 집에서 함께 시간"
+    },
+    "cta": {
+      "category": "암시적 CTA (콘텐츠 자체가 CTA)",
+      "template": "힐링 콘텐츠로 자발적 저장/공유 유도",
+      "actual_text": "귀여운 강아지 힐링 콘텐츠로 자연 공유 유도"
+    },
+    "analysis_note": "반려견 힐링 일상. 영어 제목으로 글로벌 타겟. 짧은 하루 루틴",
+    "analyzed_at": "2026-03-03T19:09:54.068743"
+  },
+  {
+    "video_file": "XiQsrsY6q80.mp4",
+    "url": "https://www.youtube.com/shorts/XiQsrsY6q80",
+    "video_id": "XiQsrsY6q80",
+    "title": "MZ부부의 일상탈출 🏖️ #여행 #브이로그 #shorts #luxury #food #신혼부부 #vlog",
+    "platform": "youtube",
+    "duration": 33.0,
+    "uploader": "레부에푸",
+    "content_type": "일상 브이로그",
+    "content_field": "여행/관광",
+    "summary": "MZ 신혼부부의 럭셔리 일상탈출 여행 브이로그",
+    "hook": {
+      "category": "비주얼 훅 (무자막)",
+      "template": "풍경/분위기 와이드샷 → 피사체 등장",
+      "actual_text": "고급 건물 외관 + 벤츠 G바겐 등장"
+    },
+    "development": {
+      "category": "루틴/프로세스",
+      "template": "장소 도착 → 탐색/체험 → 감상 → 마무리",
+      "actual_text": "출발 → 도착 → 럭셔리 숙소/맛집 → 감성 마무리"
+    },
+    "cta": {
+      "category": "공유 유도",
+      "template": "같이 X하자는 감성 유도",
+      "actual_text": "커플 여행 감성으로 공유 유도"
+    },
+    "analysis_note": "럭셔리 라이프스타일 소구. MZ 신혼부부 타겟. 해시태그 다수",
+    "analyzed_at": "2026-03-03T19:09:54.068743"
+  },
+  {
+    "video_file": "mTx6lqEhFwc.mp4",
+    "url": "https://www.youtube.com/shorts/mTx6lqEhFwc",
+    "video_id": "mTx6lqEhFwc",
+    "title": "⭐Teaser : 15살 중학생 자취 브이로그 / 06년생 자취 / 자취일상 / vlog / middle school student vlog / 티저영상 [이체스]",
+    "platform": "youtube",
+    "duration": 14,
+    "uploader": "이체스",
+    "content_type": "일상 브이로그",
+    "content_field": "인테리어/라이프스타일",
+    "summary": "15살 중학생의 자취 일상 티저. 설거지 등 살림 루틴",
+    "hook": {
+      "category": "충격/반전 훅",
+      "template": "X 없이도 Y 됩니다 (반직관 주장)",
+      "actual_text": "'15살 중학생 자취' 의외성 훅 → 설거지하는 일상 장면"
+    },
+    "development": {
+      "category": "루틴/프로세스",
+      "template": "아침 시작 → 주요 활동 → 저녁 마무리 하루 일과",
+      "actual_text": "설거지 → 자취방 정리 → 일상 활동"
+    },
+    "cta": {
+      "category": "암시적 CTA (콘텐츠 자체가 CTA)",
+      "template": "힐링 콘텐츠로 자발적 저장/공유 유도",
+      "actual_text": "독특한 설정(15살 자취)으로 호기심 유발, 본편 시청 유도"
+    },
+    "analysis_note": "14초 티저 영상. '06년생 자취' 의외성으로 관심 유도. @2chess.1 워터마크",
+    "analyzed_at": "2026-03-03T19:09:54.068743"
+  },
+  {
+    "video_file": "RuJnscQ_m4I.mp4",
+    "url": "https://www.youtube.com/shorts/RuJnscQ_m4I",
+    "video_id": "RuJnscQ_m4I",
+    "title": "빽다방 알바 공감 #shorts",
+    "platform": "youtube",
+    "duration": 60,
+    "uploader": "사내뷰공업 beautyfool",
+    "content_type": "일상 브이로그",
+    "content_field": "카페/디저트",
+    "summary": "빽다방 알바생의 바쁜 일상 공감 콘텐츠. 주문 폭주 상황",
+    "hook": {
+      "category": "감정 자극 훅",
+      "template": "혼자서 이런 데 가봤어?",
+      "actual_text": "'우당탕탕 알바 공감 빽다방 알바' + '130번 손님!!' 바쁜 상황 연출"
+    },
+    "development": {
+      "category": "루틴/프로세스",
+      "template": "카페 오프닝 → 제조 → 서빙 → 마감 하루 일과",
+      "actual_text": "주문 접수 → 음료 제조 → 서빙 → 끊임없는 주문 반복"
+    },
+    "cta": {
+      "category": "댓글 유도",
+      "template": "여러분은 어떠세요? 댓글로!",
+      "actual_text": "알바 경험 공감 댓글 유도"
+    },
+    "analysis_note": "알바 공감 콘텐츠. 빽다방 특유의 바쁜 분위기 연출. MZ 타겟",
+    "analyzed_at": "2026-03-03T19:09:54.068743"
+  },
+  {
+    "video_file": "EjRbsnwadE0.mp4",
+    "url": "https://www.youtube.com/shorts/EjRbsnwadE0",
+    "video_id": "EjRbsnwadE0",
+    "title": "군인을 위한 피부 관리 꿀팁 大공개!",
+    "platform": "youtube",
+    "duration": 44,
+    "uploader": "여드름을 끝내다 : 닥터지나",
+    "content_type": "정보/꿀팁",
+    "content_field": "뷰티/메이크업",
+    "summary": "군인 타겟 피부관리 꿀팁. 자외선 차단/세안법 등 기초 관리",
+    "hook": {
+      "category": "정보/교육 훅",
+      "template": "X하는 사람 99%가 모르는 Y",
+      "actual_text": "'군인을 위한 피부 관리 꿀팁 大공개!' 타겟 특정 훅"
+    },
+    "development": {
+      "category": "리스트형",
+      "template": "항목 나열 (TOP 5, 3가지 방법 등)",
+      "actual_text": "피부관리 팁 1→2→3 순차 나열"
+    },
+    "cta": {
+      "category": "저장 유도",
+      "template": "저장해두고 다음에 X 할 때 참고하세요",
+      "actual_text": "군생활 피부관리 참고 저장 유도"
+    },
+    "analysis_note": "군인 니치 타겟. 실용 정보 중심. 텍스트 그래픽 기반",
+    "analyzed_at": "2026-03-03T19:09:54.068743"
+  },
+  {
+    "video_file": "JW2B2_-9sys.mp4",
+    "url": "https://www.youtube.com/shorts/JW2B2_-9sys",
+    "video_id": "JW2B2_-9sys",
+    "title": "자취 꿀팁 10가지",
+    "platform": "youtube",
+    "duration": 61,
+    "uploader": "당신에게필요한10가지",
+    "content_type": "정보/꿀팁",
+    "content_field": "인테리어/라이프스타일",
+    "summary": "자취생을 위한 살림 꿀팁 10가지. 주방용품 중심 인테리어 정보",
+    "hook": {
+      "category": "정보/교육 훅",
+      "template": "X 하나로 Y가지 활용법",
+      "actual_text": "'자취 꿀팁 10가지' + 주방용품 그리드 이미지"
+    },
+    "development": {
+      "category": "리스트형",
+      "template": "항목 나열 (TOP 5, 3가지 방법 등)",
+      "actual_text": "10가지 자취 꿀팁 순차 나열 + 제품 이미지"
+    },
+    "cta": {
+      "category": "저장 유도",
+      "template": "자취생/X족 필수 저장!",
+      "actual_text": "자취생 필수 저장 유도"
+    },
+    "analysis_note": "10가지 리스트형 정보. 그리드 비주얼 + AI 생성 이미지 활용",
+    "analyzed_at": "2026-03-03T19:09:54.068743"
+  },
+  {
+    "video_file": "1-yPm2cq2Gk.mp4",
+    "url": "https://www.youtube.com/shorts/1-yPm2cq2Gk",
+    "video_id": "1-yPm2cq2Gk",
+    "title": "10억대 자산가의 돈모으는법 꿀팁! #shorts",
+    "platform": "youtube",
+    "duration": 76,
+    "uploader": "투자의 초보를 없애다 : 제로투tv",
+    "content_type": "정보/꿀팁",
+    "content_field": "재테크/투자",
+    "summary": "10억대 자산가의 재테크 비결 공개. 투자 마인드셋 중심",
+    "hook": {
+      "category": "충격/반전 훅",
+      "template": "월급 X만원으로는 절대 부자 못 됩니다",
+      "actual_text": "'투자의' 큰 글씨 + 노란 배경으로 시선 집중"
+    },
+    "development": {
+      "category": "스텝바이스텝",
+      "template": "1단계 → 2단계 → 3단계 순차 설명 (타이머 표시)",
+      "actual_text": "돈모으는 마인드셋 → 구체적 방법 → 투자 전략"
+    },
+    "cta": {
+      "category": "저장 유도",
+      "template": "저장해두고 다음에 X 할 때 참고하세요",
+      "actual_text": "재테크 꿀팁 저장 유도"
+    },
+    "analysis_note": "10억 숫자 훅. 텍스트 그래픽 기반 정보 전달. 재테크 입문 타겟",
+    "analyzed_at": "2026-03-03T19:09:54.068743"
+  },
+  {
+    "video_file": "lUMDf7qg9C0.mp4",
+    "url": "https://www.youtube.com/shorts/lUMDf7qg9C0",
+    "video_id": "lUMDf7qg9C0",
+    "title": "갤럭시 이 버튼 당장 끄세요! (지금까지 다 이게 문제였습니다)",
+    "platform": "youtube",
+    "duration": 103,
+    "uploader": "1분미만",
+    "content_type": "정보/꿀팁",
+    "content_field": "테크/가전",
+    "summary": "갤럭시 스마트폰 숨겨진 설정 꿀팁. 문제 해결형 정보",
+    "hook": {
+      "category": "충격/반전 훅",
+      "template": "X 절대 사면 안 됩니다",
+      "actual_text": "'지금까지' 자막 + 갤럭시 폰 클로즈업 → '이 버튼 당장 끄세요!'"
+    },
+    "development": {
+      "category": "문제-해결",
+      "template": "문제 제시 → 원인 설명 → 해결법 시연 → 비포애프터",
+      "actual_text": "문제 증상 제시 → 설정 화면 → 버튼 끄기 시연 → 해결"
+    },
+    "cta": {
+      "category": "저장 유도",
+      "template": "저장해두고 다음에 X 할 때 참고하세요",
+      "actual_text": "갤럭시 설정 꿀팁 저장 유도"
+    },
+    "analysis_note": "경고형 훅으로 긴급성 부여. 103초 상세 설명. 설정 화면 캡처 중심",
+    "analyzed_at": "2026-03-03T19:09:54.068743"
+  },
+  {
+    "video_file": "fyRBpYP2YQo.mp4",
+    "url": "https://www.youtube.com/shorts/fyRBpYP2YQo",
+    "video_id": "fyRBpYP2YQo",
+    "title": "초보자가 3분할 운동을 하면 안되는 이유 #shorts",
+    "platform": "youtube",
+    "duration": 43.0,
+    "uploader": "1분 운동정보",
+    "content_type": "정보/꿀팁",
+    "content_field": "헬스/운동",
+    "summary": "헬스 초보자 3분할 운동 비추천 이유 + 무분할 전신 운동 추천",
+    "hook": {
+      "category": "정보/교육 훅",
+      "template": "X 실패하는 이유, Y에 있습니다",
+      "actual_text": "'초보자가 3분할 운동을 하면 안되는 이유' + 운동 장면"
+    },
+    "development": {
+      "category": "문제-해결",
+      "template": "잘못된 방법 먼저 보여주기 → 올바른 방법 대비",
+      "actual_text": "3분할 문제점 → 무분할 전신 운동의 장점 설명 → 추천"
+    },
+    "cta": {
+      "category": "저장 유도",
+      "template": "저장해두고 다음에 X 할 때 참고하세요",
+      "actual_text": "운동 꿀팁 저장 유도"
+    },
+    "analysis_note": "VREW 편집. 운동 사진 + 자막 정보 전달. 헬스 초보 타겟",
+    "analyzed_at": "2026-03-03T19:09:54.068743"
+  },
+  {
+    "video_file": "8R8ZRvU3wso.mp4",
+    "url": "https://www.youtube.com/shorts/8R8ZRvU3wso",
+    "video_id": "8R8ZRvU3wso",
+    "title": "회피율 만렙 [Zero two dodging meme]",
+    "platform": "youtube",
+    "duration": 34.0,
+    "uploader": "소맥거핀",
+    "content_type": "챌린지/트렌드",
+    "content_field": "게임",
+    "summary": "Zero two dodging meme 챌린지. 애니메이션 회피 밈 트렌드",
+    "hook": {
+      "category": "비주얼 훅 (무자막)",
+      "template": "밈 재생 → 갑자기 프로급 재해석",
+      "actual_text": "문+벌레 일러스트 → 회피 애니메이션 시작"
+    },
+    "development": {
+      "category": "반전/서프라이즈",
+      "template": "평범한 시작 → 점점 에스컬레이션 → 예상치 못한 결말",
+      "actual_text": "회피 시도 → 점점 어려워지는 패턴 → 게임오버 or 성공 반전"
+    },
+    "cta": {
+      "category": "챌린지 참여 유도",
+      "template": "여러분도 도전해보세요 (듀엣/스티치)",
+      "actual_text": "밈 챌린지 참여 유도"
+    },
+    "analysis_note": "글로벌 밈 트렌드 (Zero two dodging). 일러스트 애니메이션 스타일",
+    "analyzed_at": "2026-03-03T19:09:54.068743"
+  },
+  {
+    "video_file": "sfALdpowuyA.mp4",
+    "url": "https://www.youtube.com/shorts/sfALdpowuyA",
+    "video_id": "sfALdpowuyA",
+    "title": "흔한 예고생들의 꿈빛파티시엘챌린지",
+    "platform": "youtube",
+    "duration": 44.0,
+    "uploader": "Yerin Lee",
+    "content_type": "챌린지/트렌드",
+    "content_field": "음악/악기",
+    "summary": "예술고 학생들이 바이올린/악기로 꿈빛파티시엘 OST 합주 챌린지",
+    "hook": {
+      "category": "비주얼 훅 (무자막)",
+      "template": "음악 비트와 동시에 퍼포먼스 시작",
+      "actual_text": "교실에서 바이올린/실로폰 합주 시작"
+    },
+    "development": {
+      "category": "반전/서프라이즈",
+      "template": "밈 재생 → 갑자기 프로급 재해석",
+      "actual_text": "익숙한 애니 OST → 예고생 프로급 합주 퍼포먼스"
+    },
+    "cta": {
+      "category": "챌린지 참여 유도",
+      "template": "이 춤 따라해보세요!",
+      "actual_text": "꿈빛파티시엘 챌린지 참여 유도"
+    },
+    "analysis_note": "예술고 학생 합주 반전. 추억 애니 OST 활용. 실력 소구",
+    "analyzed_at": "2026-03-03T19:09:54.068743"
+  },
+  {
+    "video_file": "tgtbXXiEA7M.mp4",
+    "url": "https://www.youtube.com/shorts/tgtbXXiEA7M",
+    "video_id": "tgtbXXiEA7M",
+    "title": "요이요이요 #Bardips #요이요이챌린지 #초리의리듬로그 #dancechallenge #challengeDance #딥스운동 #꾸준함 #상체운동",
+    "platform": "youtube",
+    "duration": 26,
+    "uploader": "💪 초리의 리듬로그",
+    "content_type": "챌린지/트렌드",
+    "content_field": "헬스/운동",
+    "summary": "요이요이 트렌드 음악에 맞춰 바딥스 운동 챌린지",
+    "hook": {
+      "category": "비주얼 훅 (무자막)",
+      "template": "음악 비트와 동시에 퍼포먼스 시작",
+      "actual_text": "'요이요이' 자막 + 멀티짐에서 딥스 운동 시작"
+    },
+    "development": {
+      "category": "반전/서프라이즈",
+      "template": "밈 재생 → 갑자기 프로급 재해석",
+      "actual_text": "트렌드 음악 시작 → 운동 퍼포먼스 → 비트에 맞춘 동작"
+    },
+    "cta": {
+      "category": "챌린지 참여 유도",
+      "template": "여러분도 도전해보세요 (듀엣/스티치)",
+      "actual_text": "요이요이챌린지 참여 유도"
+    },
+    "analysis_note": "트렌드 챌린지 + 운동 콘텐츠 결합. 해시태그 다수. 홈트 환경",
+    "analyzed_at": "2026-03-03T19:09:54.068743"
+  },
+  {
+    "video_file": "mw8Y4lMWPzc.mp4",
+    "url": "https://www.youtube.com/shorts/mw8Y4lMWPzc",
+    "video_id": "mw8Y4lMWPzc",
+    "title": "신체 요소 살려서 메이크업하는 방법 #shorts",
+    "platform": "youtube",
+    "duration": 23,
+    "uploader": "바카 VAKA",
+    "content_type": "튜토리얼/하우투",
+    "content_field": "뷰티/메이크업",
+    "summary": "얼굴형/신체 요소에 맞는 메이크업 튜토리얼. VAKA 풀영상 유도",
+    "hook": {
+      "category": "정보/교육 훅",
+      "template": "이것만 알면 X가 달라집니다",
+      "actual_text": "'신체 요소 살려서 메이크업하는 방법' 타이틀 + 프로 메이크업 장면"
+    },
+    "development": {
+      "category": "스텝바이스텝",
+      "template": "1단계 → 2단계 → 3단계 순차 설명 (타이머 표시)",
+      "actual_text": "포인트 파악 → 메이크업 적용 → 결과 비교"
+    },
+    "cta": {
+      "category": "롱폼 유도",
+      "template": "더 자세한 내용은 풀영상에서 확인하세요",
+      "actual_text": "VAKA 풀영상 링크 유도"
+    },
+    "analysis_note": "23초 하이라이트 클립. VAKA 플랫폼 풀영상 유도. 프로 메이크업 아티스트",
+    "analyzed_at": "2026-03-03T19:09:54.068743"
+  },
+  {
+    "video_file": "0cvI3iAk8Z0.mp4",
+    "url": "https://www.youtube.com/shorts/0cvI3iAk8Z0",
+    "video_id": "0cvI3iAk8Z0",
+    "title": "Five Million Won Drug Jjimdak Recipe (Seriously)",
+    "platform": "youtube",
+    "duration": 60.0,
+    "uploader": "1분요리 뚝딱이형",
+    "content_type": "튜토리얼/하우투",
+    "content_field": "요리/레시피",
+    "summary": "500만원 마약 찜닭 레시피. 조리법만 따라하면 되는 간단 레시피",
+    "hook": {
+      "category": "충격/반전 훅",
+      "template": "이게 X만원?! (가격 충격)",
+      "actual_text": "'조리법만' 자막 + 찜닭 조리 중 비주얼 → 500만원 레시피 어필"
+    },
+    "development": {
+      "category": "스텝바이스텝",
+      "template": "재료 나열 → 조리 과정 빠른 컷 → 완성 클로즈업",
+      "actual_text": "재료 준비 → 양념 → 조리 과정 → 완성 플레이팅"
+    },
+    "cta": {
+      "category": "저장 유도",
+      "template": "저장해두고 다음에 X 할 때 참고하세요",
+      "actual_text": "레시피 저장 유도"
+    },
+    "analysis_note": "'마약 찜닭' 자극적 네이밍. 영어 제목으로 글로벌 타겟. 비주얼 중심 레시피",
+    "analyzed_at": "2026-03-03T19:09:54.068743"
+  },
+  {
+    "video_file": "pN68QzpagqI.mp4",
+    "url": "https://www.youtube.com/shorts/pN68QzpagqI",
+    "video_id": "pN68QzpagqI",
+    "title": "중년패션 tip@shorts",
+    "platform": "youtube",
+    "duration": 81,
+    "uploader": "Basic Fashion",
+    "content_type": "튜토리얼/하우투",
+    "content_field": "패션/코디",
+    "summary": "중년 여성을 위한 옷 잘 입는 방법 스타일링 튜토리얼",
+    "hook": {
+      "category": "정보/교육 훅",
+      "template": "이것만 알면 X가 달라집니다",
+      "actual_text": "'중년여성 옷잘입는 방법 알아보겠습니다' + 패션 비주얼"
+    },
+    "development": {
+      "category": "스텝바이스텝",
+      "template": "1단계 → 2단계 → 3단계 순차 설명 (타이머 표시)",
+      "actual_text": "체형 파악 → 컬러 매칭 → 소재 선택 → 코디 완성"
+    },
+    "cta": {
+      "category": "저장 유도",
+      "template": "저장해두고 다음에 X 할 때 참고하세요",
+      "actual_text": "패션 팁 저장 유도"
+    },
+    "analysis_note": "VREW 편집. 중년 여성 타겟 니치. 패션 사진 + 자막 기반",
+    "analyzed_at": "2026-03-03T19:09:54.068743"
+  },
+  {
+    "video_file": "vFwLXp76mWI.mp4",
+    "url": "https://www.youtube.com/shorts/vFwLXp76mWI",
+    "video_id": "vFwLXp76mWI",
+    "title": "근육통의 원인은 나쁜 자세 : 코어케이블을 활용한 교정 운동 #shorts",
+    "platform": "youtube",
+    "duration": 57,
+    "uploader": "휴먼밸런스TV",
+    "content_type": "튜토리얼/하우투",
+    "content_field": "헬스/운동",
+    "summary": "나쁜 자세로 인한 근육통 원인 분석 + 코어케이블 교정 운동 튜토리얼",
+    "hook": {
+      "category": "정보/교육 훅",
+      "template": "X 실패하는 이유, Y에 있습니다",
+      "actual_text": "'근육통의 원인은 나쁜 자세' 문제 제기"
+    },
+    "development": {
+      "category": "문제-해결",
+      "template": "문제 제시 → 원인 설명 → 해결법 시연 → 비포애프터",
+      "actual_text": "근육통 원인(나쁜 자세) → 코어케이블 소개 → 교정 운동 시연"
+    },
+    "cta": {
+      "category": "저장 유도",
+      "template": "저장해두고 다음에 X 할 때 참고하세요",
+      "actual_text": "교정 운동법 저장 유도"
+    },
+    "analysis_note": "전문 정보형 튜토리얼. 원인→해결 구조. 코어케이블 장비 소개",
+    "analyzed_at": "2026-03-03T19:09:54.068743"
+  }
+]

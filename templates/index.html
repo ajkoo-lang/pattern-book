@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pattern Book</title>
+  <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+  <button class="hamburger" id="hamburger" aria-label="메뉴">
+    <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h14M3 10h14M3 14h14"/></svg>
+  </button>
+  <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+  <nav class="sidebar" id="sidebar">
+    <div class="sidebar-header">
+      <h1><span class="logo-icon">P</span> Pattern Book</h1>
+      <p class="sidebar-subtitle">숏폼 콘텐츠 패턴 분석 & 기획</p>
+    </div>
+
+    <div class="nav-group">
+      <div class="nav-group-label">작업</div>
+      <ul class="nav-list">
+        <li><a href="#analysis" class="nav-link" data-page="analysis">
+          <svg class="nav-icon" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
+          영상 분석</a></li>
+        <li><a href="#planning" class="nav-link" data-page="planning">
+          <svg class="nav-icon" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z"/></svg>
+          영상 기획</a></li>
+      </ul>
+    </div>
+
+    <div class="nav-group">
+      <div class="nav-group-label">데이터</div>
+      <ul class="nav-list">
+        <li><a href="#videos" class="nav-link" data-page="videos">
+          <svg class="nav-icon" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z"/></svg>
+          분석된 영상 <span class="nav-badge" id="badge-videos">-</span></a></li>
+        <li><a href="#plans" class="nav-link" data-page="plans">
+          <svg class="nav-icon" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"/></svg>
+          기획 목록 <span class="nav-badge" id="badge-plans">-</span></a></li>
+        <li><a href="#patterns" class="nav-link" data-page="patterns">
+          <svg class="nav-icon" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"/></svg>
+          패턴북</a></li>
+        <li><a href="#categories" class="nav-link" data-page="categories">
+          <svg class="nav-icon" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M7 7h.01M7 3h5c.512 0 1.024.195 1.414.586l7 7a2 2 0 010 2.828l-7 7a2 2 0 01-2.828 0l-7-7A1.994 1.994 0 013 12V7a4 4 0 014-4z"/></svg>
+          카테고리</a></li>
+      </ul>
+    </div>
+
+    <div class="nav-group">
+      <div class="nav-group-label">도구</div>
+      <ul class="nav-list">
+        <li><a href="#export" class="nav-link" data-page="export">
+          <svg class="nav-icon" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+          내보내기</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="content" id="content">
+    <!-- 영상 분석 -->
+    <div class="page" id="page-analysis">
+      <div class="page-header">
+        <h2>영상 분석</h2>
+        <p class="page-desc">YouTube, TikTok, Instagram 영상의 패턴을 AI로 분석합니다.</p>
+      </div>
+      <div class="page-body">
+        <div class="tabs">
+          <button class="tab active" data-tab="url-tab">URL 입력</button>
+          <button class="tab" data-tab="upload-tab">파일 업로드</button>
+        </div>
+        <div class="tab-content" id="url-tab">
+          <div class="card">
+            <div class="form-group">
+              <label>영상 URL</label>
+              <input type="text" id="analysis-url" placeholder="https://youtube.com/shorts/... 또는 https://tiktok.com/..." class="input">
+              <p class="form-hint">YouTube, TikTok, Instagram Reels URL을 지원합니다.</p>
+            </div>
+            <button class="btn btn-primary" id="btn-analyze-url">
+              <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
+              분석 시작
+            </button>
+          </div>
+        </div>
+        <div class="tab-content" id="upload-tab" style="display:none;">
+          <div class="card">
+            <div class="upload-zone" id="upload-zone">
+              <div class="upload-icon">
+                <svg width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M7 16a4 4 0 01-.88-7.903A5 5 0 1115.9 6L16 6a5 5 0 011 9.9M15 13l-3-3m0 0l-3 3m3-3v12"/></svg>
+              </div>
+              <p>파일을 드래그하거나 클릭하여 업로드</p>
+              <small>MP4, MOV 등 영상 파일 (최대 200MB)</small>
+              <input type="file" id="analysis-file" accept="video/*">
+            </div>
+            <div id="upload-filename" style="display:none;margin-top:0.8rem;"></div>
+            <button class="btn btn-primary" id="btn-analyze-upload" style="margin-top:1rem;">
+              <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
+              분석 시작
+            </button>
+          </div>
+        </div>
+        <div id="analysis-progress" style="display:none;"></div>
+        <div id="analysis-result" style="display:none;"></div>
+      </div>
+    </div>
+
+    <!-- 영상 기획 -->
+    <div class="page" id="page-planning">
+      <div class="page-header">
+        <h2>영상 기획</h2>
+        <p class="page-desc">AI와 함께 6단계로 영상 기획안을 완성합니다.</p>
+      </div>
+      <div class="page-body">
+        <div id="planning-wizard"></div>
+      </div>
+    </div>
+
+    <!-- 분석된 영상 -->
+    <div class="page" id="page-videos">
+      <div class="page-header">
+        <div class="page-header-row">
+          <div>
+            <h2>분석된 영상</h2>
+            <p class="page-desc">AI로 분석한 영상의 패턴과 구조를 확인합니다.</p>
+          </div>
+          <div class="search-bar" id="videos-search">
+            <svg class="search-icon" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
+            <input type="text" placeholder="제목, 유형, 분야로 검색..." id="videos-search-input">
+            <button class="search-clear" id="videos-search-clear">&times;</button>
+          </div>
+        </div>
+        <div class="filter-row" id="videos-filters"></div>
+      </div>
+      <div class="page-body" id="videos-list"></div>
+    </div>
+
+    <!-- 기획 목록 -->
+    <div class="page" id="page-plans">
+      <div class="page-header">
+        <div class="page-header-row">
+          <div>
+            <h2>기획 목록</h2>
+            <p class="page-desc">저장된 영상 기획안을 관리합니다.</p>
+          </div>
+          <div class="search-bar" id="plans-search">
+            <svg class="search-icon" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
+            <input type="text" placeholder="아이디어, 유형으로 검색..." id="plans-search-input">
+            <button class="search-clear" id="plans-search-clear">&times;</button>
+          </div>
+        </div>
+      </div>
+      <div class="page-body" id="plans-list"></div>
+    </div>
+
+    <!-- 패턴북 -->
+    <div class="page" id="page-patterns">
+      <div class="page-header">
+        <div class="page-header-row">
+          <div>
+            <h2>패턴북</h2>
+            <p class="page-desc">분석된 영상에서 추출한 콘텐츠 패턴 라이브러리입니다.</p>
+          </div>
+          <div class="search-bar" id="patterns-search">
+            <svg class="search-icon" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
+            <input type="text" placeholder="패턴 검색..." id="patterns-search-input">
+            <button class="search-clear" id="patterns-search-clear">&times;</button>
+          </div>
+        </div>
+      </div>
+      <div class="page-body" id="patterns-view"></div>
+    </div>
+
+    <!-- 카테고리 -->
+    <div class="page" id="page-categories">
+      <div class="page-header">
+        <h2>카테고리</h2>
+        <p class="page-desc">영상 콘텐츠의 유형과 분야 분류 체계입니다.</p>
+      </div>
+      <div class="page-body" id="categories-view"></div>
+    </div>
+
+    <!-- 내보내기 -->
+    <div class="page" id="page-export">
+      <div class="page-header">
+        <h2>내보내기</h2>
+        <p class="page-desc">패턴북 데이터를 파일로 다운로드합니다.</p>
+      </div>
+      <div class="page-body" id="export-view"></div>
+    </div>
+  </main>
+
+  <!-- 상세 패널 -->
+  <div class="detail-panel-overlay" id="detail-overlay"></div>
+  <div class="detail-panel" id="detail-panel">
+    <div class="detail-panel-header">
+      <strong id="detail-panel-title"></strong>
+      <button class="btn btn-ghost btn-icon" id="detail-panel-close">&times;</button>
+    </div>
+    <div class="detail-panel-body" id="detail-panel-body"></div>
+  </div>
+
+  <!-- 토스트 -->
+  <div id="toast" class="toast" style="display:none;"></div>
+
+  <script src="/static/js/app.js"></script>
+  <script src="/static/js/analysis.js"></script>
+  <script src="/static/js/planning.js"></script>
+  <script src="/static/js/lists.js"></script>
+  <script src="/static/js/export.js"></script>
+</body>
+</html>

@@ -1,0 +1,4 @@
+anthropic>=0.79.0
+streamlit>=1.30
+pandas
+yt-dlp>=2024.0
